@@ -385,51 +385,53 @@
 
     <script>
         const itensBase = [
-            "AWP | Gungnir",
-            "Canivete Borboleta (★) | Doppler #1",
-            "Canivete Borboleta (★) | Doppler #2",
-            "Karambit (★) | Doppler",
-            "Baioneta M9 (★) | Doppler #1",
-            "Baioneta M9 (★) | Doppler #2",
-            "Faca Talon (★) | Doppler",
-            "Faca Esqueleto (★) | Doppler",
-            "Faca Stiletto (★) | Doppler",
-            "Baioneta (★) | Doppler",
-            "Canivete (★) | Doppler",
-            "Faca Nômade (★) | Doppler",
-            "Faca Ursus (★) | Doppler",
-            "Canivete Falchion (★) | Doppler",
-            "Faca Bowie (★) | Doppler",
-            "Faca do Caçador (★) | Doppler",
-            "Faca de Cordame (★) | Doppler",
-            "Faca de Sobrevivência (★) | Doppler",
-            "Faca Gut Hook (★) | Doppler",
-            "Adagas Sombrias (★) | Doppler",
-            "Faca Navaja (★) | Doppler"
+            "M4A4 | Uivo FN",
+            "M4A1-S | Arma Esportiva",
+            "Canivete Borboleta (★) | Massacre",
+            "Karambit (★) | Massacre",
+            "Baioneta M9 (★) | Massacre",
+            "Faca Talon (★) | Massacre",
+            "Faca Esqueleto (★) | Massacre",
+            "Faca Stiletto (★) | Massacre",
+            "Baioneta (★) | Massacre",
+            "Faca Nômade (★) | Massacre",
+            "Canivete (★) | Massacre",
+            "Faca Bowie (★) | Massacre",
+            "Faca Clássica (★) | Massacre",
+            "Faca do Caçador (★) | Massacre",
+            "Faca Kukri (★) | Massacre",
+            "Faca Ursus (★) | Massacre",
+            "Canivete Falchion (★) | Massacre",
+            "Faca de Cordame (★) | Massacre",
+            "Faca de Sobrevivência (★) | Massacre",
+            "Faca Gut Hook (★) | Massacre",
+            "Adagas Sombrias (★) | Massacre",
+            "Faca Navaja (★) | Massacre"
         ];
 
         const imagens = {
-            "AWP | Gungnir": "images/gungnir.png",
-            "Canivete Borboleta (★) | Doppler #1": "images/butterfly.png",
-            "Canivete Borboleta (★) | Doppler #2": "images/butterfly.png",
-            "Karambit (★) | Doppler": "images/karambit.png",
-            "Baioneta M9 (★) | Doppler #1": "images/m9.png",
-            "Baioneta M9 (★) | Doppler #2": "images/m9.png",
-            "Faca Talon (★) | Doppler": "images/talon.png",
-            "Faca Esqueleto (★) | Doppler": "images/skeleton.png",
-            "Faca Stiletto (★) | Doppler": "images/stiletto.png",
-            "Baioneta (★) | Doppler": "images/bayonet.png",
-            "Canivete (★) | Doppler": "images/flip.png",
-            "Faca Nômade (★) | Doppler": "images/nomad.png",
-            "Faca Ursus (★) | Doppler": "images/ursus.png",
-            "Canivete Falchion (★) | Doppler": "images/falchion.png",
-            "Faca Bowie (★) | Doppler": "images/bowie.png",
-            "Faca do Caçador (★) | Doppler": "images/huntsman.png",
-            "Faca de Cordame (★) | Doppler": "images/paracord.png",
-            "Faca de Sobrevivência (★) | Doppler": "images/survival.png",
-            "Faca Gut Hook (★) | Doppler": "images/gut.png",
-            "Adagas Sombrias (★) | Doppler": "images/shadow.png",
-            "Faca Navaja (★) | Doppler": "images/navaja.png"
+            "M4A4 | Uivo FN": "images/howl.png",
+            "M4A1-S | Arma Esportiva": "images/m4a1s_weapon.png",
+            "Canivete Borboleta (★) | Massacre": "images/butterfly.png",
+            "Karambit (★) | Massacre": "images/karambit.png",
+            "Baioneta M9 (★) | Massacre": "images/m9.png",
+            "Faca Talon (★) | Massacre": "images/talon.png",
+            "Faca Esqueleto (★) | Massacre": "images/skeleton.png",
+            "Faca Stiletto (★) | Massacre": "images/stiletto.png",
+            "Baioneta (★) | Massacre": "images/bayonet.png",
+            "Faca Nômade (★) | Massacre": "images/nomad.png",
+            "Canivete (★) | Massacre": "images/flip.png",
+            "Faca Bowie (★) | Massacre": "images/bowie.png",
+            "Faca Clássica (★) | Massacre": "images/classic.png",
+            "Faca do Caçador (★) | Massacre": "images/huntsman.png",
+            "Faca Kukri (★) | Massacre": "images/kukri.png",
+            "Faca Ursus (★) | Massacre": "images/ursus.png",
+            "Canivete Falchion (★) | Massacre": "images/falchion.png",
+            "Faca de Cordame (★) | Massacre": "images/paracord.png",
+            "Faca de Sobrevivência (★) | Massacre": "images/survival.png",
+            "Faca Gut Hook (★) | Massacre": "images/gut.png",
+            "Adagas Sombrias (★) | Massacre": "images/shadow.png",
+            "Faca Navaja (★) | Massacre": "images/navaja.png"
         };
         
         const previewLinks = {};
@@ -466,7 +468,7 @@
         }
 
         let itens = carregarItens();
-        let dadosExtra = carregarDadosExtra(); // Guarda os inputs para não apagar ao re-renderizar
+        let dadosExtra = carregarDadosExtra();
 
         function confirmarReset() {
             if (confirm("Você quer mesmo resetar os itens e apagar os dados digitados?")) {
@@ -489,7 +491,6 @@
         function atualizarTabela() {
             tabela.innerHTML = "";
             for (const [nome, qtd] of Object.entries(itens)) {
-                // Se não existir dados desse item, cria os campos vazios
                 if (!dadosExtra[nome]) {
                     dadosExtra[nome] = { id: "", dol: "" };
                 }
@@ -504,7 +505,6 @@
                     <td>${qtd > 0 ? "DISPONÍVEL" : "SORTEADO"}</td>
                 `;
 
-                // Salva automaticamente enquanto você digita
                 tr.querySelector('.id-input').addEventListener('input', (e) => {
                     dadosExtra[nome].id = e.target.value;
                     salvarDadosExtra();
@@ -605,12 +605,12 @@
                     
                     itens[nomeSorteado] = 0;
                     salvarItens(itens);
-                    atualizarTabela(); // Atualiza a tabela (e restaura os inputs salvos automaticamente)
+                    atualizarTabela();
                     
                     isSpinning = false;
                     lastSortedItem = nomeSorteado;
 
-                    if (nomeSorteado.includes("Gungnir")) {
+                    if (nomeSorteado.includes("Uivo")) {
                         if(dloreSound) dloreSound.play().catch(e => console.log(e));
                     }
 
@@ -668,4 +668,3 @@
     </script>
 </body>
 </html>
-```<FollowUp> Tem mais algum ajuste ou outra série de skins que você planeja adicionar futuramente na roleta?
